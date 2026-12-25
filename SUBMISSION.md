@@ -6,7 +6,6 @@
 
 **GitHub repository:** https://github.com/procoder1-pixel/npontu-sms-spam-api
 
-Replace `YOUR_USERNAME` with the account the code is pushed to, then upload this file (or `SUBMISSION.pdf`) on the job portal.
 
 ## 1. What was built
 

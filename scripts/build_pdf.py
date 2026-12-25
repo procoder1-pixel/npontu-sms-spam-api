@@ -1,4 +1,4 @@
-"""Build SUBMISSION.pdf from the same facts as SUBMISSION.md.
+﻿"""Build SUBMISSION.pdf from the same facts as SUBMISSION.md.
 
 Usage (from the project root):
     python scripts/build_pdf.py
@@ -82,12 +82,6 @@ def main() -> None:
     pdf.set_font("Helvetica", "B", 11)
     write(pdf, f"GitHub repository:\n{REPO}", 6)
     pdf.ln(1)
-    pdf.set_font("Helvetica", "I", 10)
-    pdf.set_text_color(70, 70, 70)
-    write(
-        pdf,
-        5,
-    )
 
     heading(pdf, "1. What was built")
     body(
