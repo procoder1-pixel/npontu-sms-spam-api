@@ -1,0 +1,9 @@
+{
+  "count": 4459,
+  "mean_length": 79.97,
+  "url_rate": 0.0206,
+  "phone_rate": 0.0946,
+  "spam_prediction_rate": 0.137,
+  "mean_spam_probability": 0.2046,
+  "vocabulary_size": 11678
+}

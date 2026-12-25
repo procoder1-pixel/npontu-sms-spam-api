@@ -1,0 +1,11 @@
+SMS Spam Collection
+UCI Machine Learning Repository
+https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+
+Almeida, T.A., Gomez Hidalgo, J.M., Yamakami, A.
+Contributions to the Study of SMS Spam Filtering: New Collection and Results.
+Proceedings of the 2011 ACM Symposium on Document Engineering (DOCENG'11).
+
+This copy is the public tab-separated release (label, message), 5,574 rows.
+The local file was saved from the widely mirrored public copy of that collection
+so the project trains without an extra download.

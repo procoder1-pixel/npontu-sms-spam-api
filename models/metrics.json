@@ -1,0 +1,58 @@
+{
+  "dataset": "UCI SMS Spam Collection",
+  "source": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "rows": 5574,
+  "spam_rows": 747,
+  "ham_rows": 4827,
+  "test_size": 0.2,
+  "random_state": 42,
+  "positive_class": "spam",
+  "accuracy": 0.9892,
+  "precision_spam": 0.966,
+  "recall_spam": 0.953,
+  "f1_spam": 0.9595,
+  "roc_auc": 0.9952,
+  "confusion_matrix": {
+    "labels": [
+      "ham",
+      "spam"
+    ],
+    "matrix": [
+      [
+        961,
+        5
+      ],
+      [
+        7,
+        142
+      ]
+    ]
+  },
+  "classification_report": {
+    "ham": {
+      "precision": 0.9927685950413223,
+      "recall": 0.994824016563147,
+      "f1-score": 0.9937952430196484,
+      "support": 966.0
+    },
+    "spam": {
+      "precision": 0.9659863945578231,
+      "recall": 0.9530201342281879,
+      "f1-score": 0.9594594594594594,
+      "support": 149.0
+    },
+    "accuracy": 0.989237668161435,
+    "macro avg": {
+      "precision": 0.9793774947995727,
+      "recall": 0.9739220753956674,
+      "f1-score": 0.9766273512395539,
+      "support": 1115.0
+    },
+    "weighted avg": {
+      "precision": 0.98918962833994,
+      "recall": 0.989237668161435,
+      "f1-score": 0.9892068737367173,
+      "support": 1115.0
+    }
+  }
+}
