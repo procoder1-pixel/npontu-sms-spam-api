@@ -18,7 +18,7 @@ OUT = ROOT / "SUBMISSION.pdf"
 REPO = (
     sys.argv[1]
     if len(sys.argv) > 1
-    else "https://github.com/YOUR_USERNAME/npontu-sms-spam-api"
+    else "https://github.com/procoder1-pixel/npontu-sms-spam-api"
 )
 
 
@@ -86,7 +86,6 @@ def main() -> None:
     pdf.set_text_color(70, 70, 70)
     write(
         pdf,
-        "If the link still contains YOUR_USERNAME, replace it with the real repository URL before uploading this PDF to the job portal.",
         5,
     )
 

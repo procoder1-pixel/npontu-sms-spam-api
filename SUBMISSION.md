@@ -4,7 +4,7 @@
 **Date:** 25 December 2026
 **Department:** Engineering — ISS Officer Intern
 
-**GitHub repository:** https://github.com/YOUR_USERNAME/npontu-sms-spam-api
+**GitHub repository:** https://github.com/procoder1-pixel/npontu-sms-spam-api
 
 Replace `YOUR_USERNAME` with the account the code is pushed to, then upload this file (or `SUBMISSION.pdf`) on the job portal.
 
